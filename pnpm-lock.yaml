@@ -320,13 +320,13 @@ importers:
     dependencies:
       drizzle-orm:
         specifier: ^0.45.0
-        version: 0.45.2(postgres@3.4.9)
+        version: 0.45.2(postgres@3.4.11)
       drizzle-zod:
         specifier: ^0.8.0
-        version: 0.8.3(drizzle-orm@0.45.2(postgres@3.4.9))(zod@4.4.3)
+        version: 0.8.3(drizzle-orm@0.45.2(postgres@3.4.11))(zod@4.4.3)
       postgres:
         specifier: ^3.4.4
-        version: 3.4.9
+        version: 3.4.11
       zod:
         specifier: ^4.0.0
         version: 4.4.3
@@ -541,7 +541,7 @@ importers:
         version: 4.3.3(vite@8.0.16(@types/node@24.19.5)(esbuild@0.28.0)(jiti@2.7.0)(tsx@4.22.4)(yaml@2.9.0))
       drizzle-orm:
         specifier: ^0.45.2
-        version: 0.45.2(postgres@3.4.9)
+        version: 0.45.2(postgres@3.4.11)
       glob:
         specifier: ^13.0.6
         version: 13.0.7
@@ -7416,8 +7416,8 @@ packages:
     resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
-  postgres@3.4.9:
-    resolution: {integrity: sha512-GD3qdB0x1z9xgFI6cdRD6xu2Sp2WCOEoe3mtnyB5Ee0XrrL5Pe+e4CCnJrRMnL1zYtRDZmQQVbvOttLnKDLnaw==}
+  postgres@3.4.11:
+    resolution: {integrity: sha512-Nq+91BoO4YpEuINyPO+Vq61gyZSqLnhYxxlmTM4yFnJNljC8awbwLlIfUyWlLFLb05Vkx3pPfv6FSvCu/CA2CA==}
     engines: {node: '>=12'}
 
   powershell-utils@0.1.0:
@@ -7454,8 +7454,8 @@ packages:
   property-information@7.2.0:
     resolution: {integrity: sha512-IAtzIB6sUiWaJYrX9smp3V46pBGbBeLFRGdh25kg1334VcBlD8HzhPeNIWQH9zhGmo2itIe25EHt9dQP7G5hmg==}
 
-  prosemirror-changeset@2.5.0:
-    resolution: {integrity: sha512-CdYVroZq6MKkq7levKkGFIfOkU8ZnpOXyX1oUjkTJhbmWM11ikkhFqdKlwZ1rJa8e3FSTHrP9wFUGLTeCdjMew==}
+  prosemirror-changeset@2.5.1:
+    resolution: {integrity: sha512-QsFXLikkQypTLW06j62tH8Yzukw7CbSZJ17CnEuz/9zMDFlCB/riQcXXBHqS6P/ApQ9n91kNcbqd0zjAQFHEkg==}
 
   prosemirror-commands@1.7.3:
     resolution: {integrity: sha512-0qasJJL5b8qa12ofih8FNsEHHGND83CxKHTYqnkyBB0jZXyeoZCnknJW/TjSs9Tv3l5aHWTnCaPeYI8BdpCIJQ==}
@@ -7487,11 +7487,11 @@ packages:
   prosemirror-tables@1.8.5:
     resolution: {integrity: sha512-V/0cDCsHKHe/tfWkeCmthNUcEp1IVO3p6vwN8XtwE9PZQLAZJigbw3QoraAdfJPir4NKJtNvOB8oYGKRl+t0Dw==}
 
-  prosemirror-transform@1.13.1:
-    resolution: {integrity: sha512-51Zo6e7ZdZw6VQh1TS3HMHgEbUWmEDm8bXsytl8ZEIGy2yffhHHd6ztB6RP43KXMC+jWCXuZFqOJurty2A8eFw==}
+  prosemirror-transform@1.14.0:
+    resolution: {integrity: sha512-jlK8a3GCPkk7KsFPR6I5FhSXL7PuwcIskvXXEFYf6GirCaXh7DIfkEO+fVgHSBRLVIIjuEOP7aZjeu/REJNYOA==}
 
-  prosemirror-view@1.45.0:
-    resolution: {integrity: sha512-QjM9xIIls7k/76hKTsXowdUw+YiJLWhSkcjrDIJw6EQre/8zpF1Ni3iRBRqP56nI0QemZNlAECucdqtmeglQ1A==}
+  prosemirror-view@1.46.0:
+    resolution: {integrity: sha512-roml193dTwXi1JHxLjCWSxqrA1WEquhCE3czpXbOYwDOl0GKFXRBOZUq88tB/FxaVodDPukMF5BV62yjjnVisA==}
 
   proxy-addr@2.0.7:
     resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
@@ -11648,7 +11648,7 @@ snapshots:
 
   '@tiptap/pm@3.26.0':
     dependencies:
-      prosemirror-changeset: 2.5.0
+      prosemirror-changeset: 2.5.1
       prosemirror-commands: 1.7.3
       prosemirror-dropcursor: 1.8.4
       prosemirror-gapcursor: 1.4.1
@@ -11659,8 +11659,8 @@ snapshots:
       prosemirror-schema-list: 1.6.1
       prosemirror-state: 1.4.4
       prosemirror-tables: 1.8.5
-      prosemirror-transform: 1.13.1
-      prosemirror-view: 1.45.0
+      prosemirror-transform: 1.14.0
+      prosemirror-view: 1.46.0
 
   '@tiptap/react@3.26.0(@floating-ui/dom@1.7.6)(@tiptap/core@3.26.0(@tiptap/pm@3.26.0))(@tiptap/pm@3.26.0)(@types/react-dom@19.2.3(@types/react@19.2.16))(@types/react@19.2.16)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
     dependencies:
@@ -13042,13 +13042,13 @@ snapshots:
       esbuild: 0.25.12
       tsx: 4.22.4
 
-  drizzle-orm@0.45.2(postgres@3.4.9):
+  drizzle-orm@0.45.2(postgres@3.4.11):
     optionalDependencies:
-      postgres: 3.4.9
+      postgres: 3.4.11
 
-  drizzle-zod@0.8.3(drizzle-orm@0.45.2(postgres@3.4.9))(zod@4.4.3):
+  drizzle-zod@0.8.3(drizzle-orm@0.45.2(postgres@3.4.11))(zod@4.4.3):
     dependencies:
-      drizzle-orm: 0.45.2(postgres@3.4.9)
+      drizzle-orm: 0.45.2(postgres@3.4.11)
       zod: 4.4.3
 
   dunder-proto@1.0.1:
@@ -15978,7 +15978,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  postgres@3.4.9: {}
+  postgres@3.4.11: {}
 
   powershell-utils@0.1.0: {}
 
@@ -16011,40 +16011,40 @@ snapshots:
 
   property-information@7.2.0: {}
 
-  prosemirror-changeset@2.5.0:
+  prosemirror-changeset@2.5.1:
     dependencies:
-      prosemirror-transform: 1.13.1
+      prosemirror-transform: 1.14.0
 
   prosemirror-commands@1.7.3:
     dependencies:
       prosemirror-model: 1.26.0
       prosemirror-state: 1.4.4
-      prosemirror-transform: 1.13.1
+      prosemirror-transform: 1.14.0
 
   prosemirror-dropcursor@1.8.4:
     dependencies:
       prosemirror-state: 1.4.4
-      prosemirror-transform: 1.13.1
-      prosemirror-view: 1.45.0
+      prosemirror-transform: 1.14.0
+      prosemirror-view: 1.46.0
 
   prosemirror-gapcursor@1.4.1:
     dependencies:
       prosemirror-keymap: 1.2.3
       prosemirror-model: 1.26.0
       prosemirror-state: 1.4.4
-      prosemirror-view: 1.45.0
+      prosemirror-view: 1.46.0
 
   prosemirror-history@1.5.3:
     dependencies:
       prosemirror-state: 1.4.4
-      prosemirror-transform: 1.13.1
-      prosemirror-view: 1.45.0
+      prosemirror-transform: 1.14.0
+      prosemirror-view: 1.46.0
       rope-sequence: 1.3.4
 
   prosemirror-inputrules@1.7.0:
     dependencies:
       prosemirror-state: 1.4.4
-      prosemirror-transform: 1.13.1
+      prosemirror-transform: 1.14.0
 
   prosemirror-keymap@1.2.3:
     dependencies:
@@ -16059,31 +16059,31 @@ snapshots:
     dependencies:
       prosemirror-model: 1.26.0
       prosemirror-state: 1.4.4
-      prosemirror-transform: 1.13.1
+      prosemirror-transform: 1.14.0
 
   prosemirror-state@1.4.4:
     dependencies:
       prosemirror-model: 1.26.0
-      prosemirror-transform: 1.13.1
-      prosemirror-view: 1.45.0
+      prosemirror-transform: 1.14.0
+      prosemirror-view: 1.46.0
 
   prosemirror-tables@1.8.5:
     dependencies:
       prosemirror-keymap: 1.2.3
       prosemirror-model: 1.26.0
       prosemirror-state: 1.4.4
-      prosemirror-transform: 1.13.1
-      prosemirror-view: 1.45.0
+      prosemirror-transform: 1.14.0
+      prosemirror-view: 1.46.0
 
-  prosemirror-transform@1.13.1:
+  prosemirror-transform@1.14.0:
     dependencies:
       prosemirror-model: 1.26.0
 
-  prosemirror-view@1.45.0:
+  prosemirror-view@1.46.0:
     dependencies:
       prosemirror-model: 1.26.0
       prosemirror-state: 1.4.4
-      prosemirror-transform: 1.13.1
+      prosemirror-transform: 1.14.0
 
   proxy-addr@2.0.7:
     dependencies:
