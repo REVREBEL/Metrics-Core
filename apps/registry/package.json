@@ -34,7 +34,7 @@
     "@types/react-dom": "19.2.3",
     "autoprefixer": "^10.4.19",
     "eslint": "^9",
-    "eslint-config-next": "16.2.9",
+    "eslint-config-next": "16.5.3",
     "glob": "^10.4.2",
     "postcss": "^8.4.39",
     "turbopack": "^0.0.1"
